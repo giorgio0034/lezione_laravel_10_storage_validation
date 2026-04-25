@@ -25,18 +25,13 @@
 
 
     <div class="container">
-        <div class="row">
-            @foreach ($trainee as $traine)
-                <div class="col-12 col-md-6">
-                    <div class="card" style="width: 18rem;">
-                        <div class="card-body">
-                            <h5 class="card-title">{{$traine->name}}</h5>
-                            <h6 class="card-subtitle mb-2 text-body-secondary">{{$traine->surname}}</h6>
-                            <p class="card-text">{{$traine->age}}</p>
-                            <a href="#" class="card-link">Card link</a>
-                            <a href="#" class="card-link">Another link</a>
-                        </div>
-                    </div>
+        <div class="row g-4">
+            @foreach ($trainees as $trainee)
+                <div class="col-12 col-md-4">
+                    <x-card
+                     :trainee="$trainee"
+                    />
+                </div>
             @endforeach
         </div>
 

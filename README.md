@@ -1,58 +1,43 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+git remote remove origin
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+-Comando per rimuovere l'attuale origine del progetto e poterlo associare ad una nuova repository
 
-## About Laravel
+-Clone progetto
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+cp .env.example .env
+composer install
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+-andiamo a modificare il .env con i dati relativi al database;
+-php artisan key:gen
+-php artisan migrate-> lancia le migrazioni che creano le tabelle del nostro paese
+-npm i
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+# Storage
 
-## Learning Laravel
+la memoria adibita a contenere i media del nostro progetto
+Locale o Esterno
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+-Un servizio famoso esterno è S3 di AWS
+-add_img_column_to_trainees_table
+-questa migrazione ha il compito di aggiungere una colonna chiamata 'img' alla tabella 'trainees'
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+:product="$product"
+Utilizzo questa sintassi per passare nel componente tutto il riferimento dell'oggetto Product senza< separare le informazioni in singole proprietà
 
-## Agentic Development
+php artisan storage:link
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+questo comando crea un link simbolico di storage all'interno nella cartella public
 
-```bash
-composer require laravel/boost --dev
+Storage::url()=> metodo ricostruisce i path dell'immagine a partire dal valore che abbiamo nel database
 
-php artisan boost:install
-```
+php artisan make:request
+-Crea una nuova request che può essere customizzata
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+-Display Error
 
-## Contributing
+https://laravel.com/docs/12.x/validation#quick-displaying-the-validation-errors
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
 
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+-List Error
+https://laravel.com/docs/12.x/validation#available-validation-rules
